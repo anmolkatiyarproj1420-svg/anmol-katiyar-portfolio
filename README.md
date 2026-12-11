@@ -16,8 +16,7 @@ Then visit `http://127.0.0.1:4173/`.
 
 Assets used by the page include:
 
-- `newprofile.jpeg` (source portrait)
-- `newprofile-cutout.png` (transparent portrait derived from `newprofile.jpeg`, composited over the page's ivory backgrounds)
+- `newprofile.jpeg` (portrait used in the hero and about sections)
 - `LPU.png`
 - `lpubg.jpeg`
 - `ROSY.png`
@@ -28,15 +27,20 @@ Assets used by the page include:
 - `salesboard.png`
 - `dataanalytics.png`
 - `exoplanet.png`
+- `Portfolio.png`
 - `Anmol_Katiyar_Resume.pdf`
+- `business.jpeg`
+- `cdp (2).jpeg`
 - `nptel.jpeg`
+- `powerbi.jpeg`
+- `seo.jpeg`
 - `aiforall.jpeg`
 - `ai.jpeg`
 - `ieee.jpeg`
 - `tata.jpeg`
 - `adca.jpeg`
 
-No supplied assets are renamed or duplicated. Certificate images are included in the project; the contact form uses an email draft fallback because no third-party form service is configured.
+The page styles and JavaScript are embedded in `index.html`. No supplied assets are renamed or duplicated. Certificate images are included in the project; the contact form uses an email draft fallback because no third-party form service is configured.
 
 ## Deploy to GitHub Pages
 
